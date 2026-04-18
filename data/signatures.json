@@ -1,0 +1,35 @@
+{
+  "cookie_names": [
+    "honeypot",
+    "trap",
+    "decoy",
+    "canary",
+    "crawler"
+  ],
+  "headers_suspicious": [
+    "x-honeypot",
+    "x-canary-token",
+    "x-trap-id"
+  ],
+  "security_headers": [
+    "content-security-policy",
+    "strict-transport-security",
+    "x-content-type-options"
+  ],
+  "fake_endpoints": [
+    "/admin",
+    "/wp-admin",
+    "/.env",
+    "/backup",
+    "/phpmyadmin"
+  ],
+  "weights": {
+    "cookies": 14,
+    "html_comments": 14,
+    "hidden_fields": 14,
+    "fake_endpoints": 14,
+    "response_time": 14,
+    "http_headers": 14,
+    "fingerprint_mismatch": 16
+  }
+}
